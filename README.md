@@ -18,7 +18,8 @@ To ensure dynamic accuracy, the physical plant was calibrated by:
 
 To establish a baseline, the passive suspension was tested against a standard road disturbance. The key metrics tracked were:
 * **Ride Comfort:** Measured via the sprung mass acceleration.
-* **Safety/Handling:** Measured via the maximum suspension deflection to ensure the strut does not bottom out.
+* **Safety (Suspension Travel):** Measured via the maximum suspension deflection to ensure the mechanical strut does not bottom out.
+* **Tyre Handling (Road Grip):** Measured via tyre deflection to ensure the rubber maintains constant contact with the road surface without excessive bouncing.
 
 ## 3. System Architecture
 ![Simulink Architecture](suspension_v2.png)
